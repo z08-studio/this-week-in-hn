@@ -8,4 +8,8 @@ It covers technology, science, startups, culture, and inventive projects, with a
 
 [Subscribe on Substack](https://thisweekinhn.substack.com) to receive the latest issue in your inbox.
 
+## Latest issue
+
+[This Week in HN #02](https://thisweekinhn.substack.com/p/this-week-in-hn-02) · [Markdown archive](archive/2026/2026-11-06-issue-02.md)
+
 Part of **This Week In Newsletters**, maintained by **z08 Studio**.

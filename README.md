@@ -10,6 +10,6 @@ It covers technology, science, startups, culture, and inventive projects, with a
 
 ## Latest issue
 
-[This Week in HN #05](https://thisweekinhn.substack.com/p/this-week-in-hn-05) · [Markdown archive](archive/2026/2026-11-27-issue-05.md)
+[This Week in HN #06](https://thisweekinhn.substack.com/p/this-week-in-hn-06) · [Markdown archive](archive/2026/2026-12-04-issue-06.md)
 
 Part of **This Week In Newsletters**, maintained by **z08 Studio**.

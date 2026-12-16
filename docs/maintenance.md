@@ -43,7 +43,7 @@ Omit the filename only when there is exactly one regular draft with a valid issu
 ## Repository layout
 
 - `assets/avatar.png`: the approved H1 orange folded H logo, preserved from its original master.
-- `assets/banner.png`: the orange README masthead, matching the Obsidian banner's editorial style.
+- The [README masthead](../assets/banner.png) shows the orange folded H beside the title and Friday schedule in white on black. The [editable SVG](../assets/banner.svg) uses Helvetica Neue Bold.
 - `drafts/`: ignored, unpublished working material.
 - `archive/`: reviewed editions after publication.
 - `docs/`: maintenance and editorial guidance.
